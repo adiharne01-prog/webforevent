@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Royal Event | Event Management</title>
+
+  <!-- Swiper CSS -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css"/>
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+
+  <!-- Custom CSS -->
+<link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+
+<!-- ================= HEADER ================= -->
+<header class="header">
+  <a href="#" class="logo"><span>Royal</span>Event</a>
+
+  <nav class="navbar">
+    <a href="#home">home</a>
+    <a href="#about">about</a>
+    <a href="#service">services</a>
+    <a href="#gallery">gallery</a>
+    <a href="#price">price</a>
+    <a href="#review">review</a>
+    <a href="#contact">contact</a>
+  </nav>
+
+  <div class="auth-btns">
+    <button id="loginBtn" class="btn-auth login-btn">🔐 Sign In</button>
+    <button id="signupBtn" class="btn-auth signup-btn">📝 Sign Up</button>
+    <button id="dashboardBtn" class="btn-auth dashboard-btn" style="display:none;">📊 Dashboard</button>
+    <button id="logoutBtn" class="btn-auth logout-btn" style="display:none;">👋 Logout</button>
+  </div>
+
+  <div id="menu-bars" class="fas fa-bars"></div>
+</header>
+
+<!-- LOGIN POPUP -->
+<div id="loginPopup" class="modal">
+  <div class="modal-content">
+    <span class="close" id="closeLogin">&times;</span>
+    <h2>Sign In</h2>
+    <form id="loginForm">
+      <input type="email" id="loginEmail" placeholder="Enter your email" required>
+      <input type="password" id="loginPassword" placeholder="Enter your password" required>
+      <button type="submit" class="btn-submit">Sign In</button>
+    </form>
+    <p>Don't have account? <span id="switchToSignup" class="toggle-link">Sign Up</span></p>
+  </div>
+</div>
+
+<!-- SIGNUP POPUP -->
+<div id="signupPopup" class="modal">
+  <div class="modal-content">
+    <span class="close" id="closeSignup">&times;</span>
+    <h2>Create Account</h2>
+    <form id="signupForm">
+      <input type="text" id="signupName" placeholder="Enter your full name" required>
+      <input type="email" id="signupEmail" placeholder="Enter your email" required>
+      <input type="password" id="signupPassword" placeholder="Enter your password" required>
+      <button type="submit" class="btn-submit">Create Account</button>
+    </form>
+    <p>Already have account? <span id="switchToLogin" class="toggle-link">Sign In</span></p>
+  </div>
+</div>
+
+<!-- ================= HOME ================= -->
+<section class="home" id="home">
+  <div class="home-bg">
+    <div class="overlay"></div>
+    <div class="content">
+      <h1>Turning Your <span>Special Moments</span> Into Royal Memories</h1>
+      <p>Professional wedding, birthday & corporate event planning</p>
+      <div class="btns">
+
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ================= ABOUT ================= -->
+<section class="about" id="about">
+  <h1 class="heading"><span>about</span> us</h1>
+  <div class="row">
+    <div class="content">
+      <h3>your celebration deserves royal planning</h3>
+      <p>
+        Royal Event is a professional event management company that specializes
+        in weddings, birthdays, corporate and cultural events.
+      </p>
+      <p>
+        Our experienced team ensures perfection, creativity and complete
+        customer satisfaction.
+      </p>
+    </div>
+  </div>
+</section>
+
+
+<!-- ================= SERVICES ================= -->
+<section class="service" id="service">
+  <h1 class="heading">our <span>services</span></h1>
+  <div class="box-container">
+    <div class="box"><i class="fas fa-envelope"></i><h3>invitation design</h3><p>Creative invitation cards matching your event theme.</p></div>
+    <div class="box"><i class="fas fa-camera"></i><h3>photography</h3><p>Professional photo & video coverage.</p></div>
+    <div class="box"><i class="fas fa-music"></i><h3>entertainment</h3><p>DJ, music & stage performances.</p></div>
+    <div class="box"><i class="fas fa-utensils"></i><h3>catering</h3><p>Delicious food with customized menu.</p></div>
+    <div class="box"><i class="fas fa-car"></i><h3>event vehicles</h3><p>Luxury transport arrangements.</p></div>
+    <div class="box"><i class="fas fa-map-marker-alt"></i><h3>venue selection</h3><p>Best venue as per budget & capacity.</p></div>
+  </div>
+</section>
+
+<!-- ================= GALLERY ================= -->
+<section class="gallery" id="gallery">
+  <h1 class="heading">our <span>gallery</span></h1>
+  <div class="box-container">
+    <div class="box"><img src="images/wedding1.jpg" alt="Wedding Event"><h3 class="title">Wedding Event</h3></div>
+    <div class="box"><img src="images/birthday.jpg" alt="Birthday Party"><h3 class="title">Birthday Party</h3></div>
+    <div class="box"><img src="images/corporate.jpg" alt="Corporate Event"><h3 class="title">Corporate Event</h3></div>
+    <div class="box"><img src="images/music.jpg" alt="Music Night"><h3 class="title">Music Night</h3></div>
+  </div>
+</section>
+
+<!-- ================= PRICE ================= -->
+<section class="price" id="price">
+  <h1 class="heading">our <span>pricing</span> plans</h1>
+  <p class="price-subtitle">Choose the perfect package for your special event</p>
+  
+  <div class="box-container">
+    <!-- Basic Plan -->
+    <div class="box price-box">
+      <div class="plan-icon">🎉</div>
+      <h3 class="title">basic</h3>
+      <div class="price-tag">
+        <span class="currency">₹</span>
+        <span class="amount">25,000</span>
+      </div>
+      <p class="plan-desc">Perfect for small gatherings</p>
+      
+      <ul class="features">
+        <li><i class="fas fa-check"></i> Venue Coordination</li>
+        <li><i class="fas fa-check"></i> Catering for 50 guests</li>
+        <li><i class="fas fa-check"></i> Basic Decoration</li>
+        <li><i class="fas fa-check"></i> Sound System</li>
+        <li><i class="fas fa-check"></i> 4 Hours Duration</li>
+      </ul>
+      
+      <button class="plan-btn">Select Plan</button>
+    </div>
+    
+    <!-- Medium Plan -->
+    <div class="box price-box">
+      <div class="plan-icon">💎</div>
+      <h3 class="title">medium</h3>
+      <div class="price-tag">
+        <span class="currency">₹</span>
+        <span class="amount">35,000</span>
+      </div>
+      <p class="plan-desc">Great for medium events</p>
+      
+      <ul class="features">
+        <li><i class="fas fa-check"></i> Premium Venue</li>
+        <li><i class="fas fa-check"></i> Catering for 100 guests</li>
+        <li><i class="fas fa-check"></i> Elegant Decoration</li>
+        <li><i class="fas fa-check"></i> DJ + Sound System</li>
+        <li><i class="fas fa-check"></i> Photography (4 Hours)</li>
+        <li><i class="fas fa-check"></i> 6 Hours Duration</li>
+      </ul>
+      
+      <button class="plan-btn">Select Plan</button>
+    </div>
+    
+    <!-- Premium Plan -->
+    <div class="box price-box featured">
+      <div class="best-badge">⭐ BEST VALUE</div>
+      <div class="plan-icon">✨</div>
+      <h3 class="title">premium</h3>
+      <div class="price-tag">
+        <span class="currency">₹</span>
+        <span class="amount">50,000</span>
+      </div>
+      <p class="plan-desc">Most popular choice</p>
+      
+      <ul class="features">
+        <li><i class="fas fa-check"></i> Premium Venue</li>
+        <li><i class="fas fa-check"></i> Catering for 150 guests</li>
+        <li><i class="fas fa-check"></i> Elegant Decoration</li>
+        <li><i class="fas fa-check"></i> DJ + Sound System</li>
+        <li><i class="fas fa-check"></i> Photography (6 Hours)</li>
+        <li><i class="fas fa-check"></i> Custom Invitations</li>
+      </ul>
+      
+      <button class="plan-btn featured-btn">Select Plan</button>
+    </div>
+    
+    <!-- Royal Plan -->
+    <div class="box price-box">
+      <div class="plan-icon">👑</div>
+      <h3 class="title">royal</h3>
+      <div class="price-tag">
+        <span class="currency">₹</span>
+        <span class="amount">90,000</span>
+      </div>
+      <p class="plan-desc">Luxury experience</p>
+      
+      <ul class="features">
+        <li><i class="fas fa-check"></i> Premium Luxury Venue</li>
+        <li><i class="fas fa-check"></i> Catering for 300+ guests</li>
+        <li><i class="fas fa-check"></i> Grand Decoration & Setup</li>
+        <li><i class="fas fa-check"></i> Professional DJ & Lighting</li>
+        <li><i class="fas fa-check"></i> Photography + Videography</li>
+        <li><i class="fas fa-check"></i> Event Manager</li>
+        <li><i class="fas fa-check"></i> Full Day Coverage</li>
+      </ul>
+      
+      <button class="plan-btn">Select Plan</button>
+    </div>
+  </div>
+</section>
+
+<section class="booking" id="booking">
+  <h1 class="heading">book <span>event</span></h1>
+
+  <form id="bookingForm">
+    <div class="inputBox">
+      <input type="text" id="bookingName" placeholder="your name" required>
+      <input type="email" id="bookingEmail" placeholder="your email" required>
+    </div>
+
+    <div class="inputBox">
+      <input type="number" id="bookingPhone" placeholder="your phone" required>
+      <select id="bookingEventType" required>
+        <option value="">select event type</option>
+        <option>Wedding</option>
+        <option>Birthday</option>
+        <option>Corporate Event</option>
+        <option>Engagement</option>
+        <option>Other</option>
+      </select>
+    </div>
+
+    <div class="inputBox">
+      <input type="date" id="bookingDate" required>
+      <input type="text" id="bookingLocation" placeholder="event location" required>
+    </div>
+
+    <textarea id="bookingMessage" placeholder="additional message" cols="20" rows="8"></textarea>
+
+    <input type="submit" value="book now" class="btn">
+  </form>
+</section>
+<!-- ================= REVIEW ================= -->
+<section class="review" id="review">
+  <h1 class="heading">client <span>review</span></h1>
+  <div class="swiper review-slider">
+    <div class="swiper-wrapper">
+      <div class="swiper-slide box"><h3>Aarav Sharma</h3><span>Wedding Client</span><p>Excellent planning & professional service.</p></div>
+      <div class="swiper-slide box"><h3>Radha Patil</h3><span>Birthday Event</span><p>Beautiful decoration and perfect coordination.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CONTACT ================= -->
+<section class="contact" id="contact">
+  <h1 class="heading"><span>contact</span> us</h1>
+
+  <form id="contact-form">
+    <input type="text" name="from_name" placeholder="Your Name" class="box" required>
+    <input type="email" name="reply_to" placeholder="Your Email" style="width:100%; text-transform: lowercase;" required>
+    <textarea name="message" placeholder="Write your message" required></textarea>
+    <input type="submit" value="Send Message" class="btn">
+  </form>
+</section>
+
+<!-- ================= DASHBOARD ================= -->
+<section class="dashboard" id="dashboard" style="display:none;">
+  <div class="dashboard-container">
+    <div class="dashboard-header">
+      <h1>Welcome to Your <span>Dashboard</span></h1>
+      <button id="closeDashboard" class="close-dash">✕</button>
+    </div>
+
+    <div class="dashboard-content">
+      <!-- Sidebar Navigation -->
+      <div class="dashboard-sidebar">
+        <nav class="dash-nav">
+          <button class="dash-nav-btn active" data-tab="overview">
+            <i class="fas fa-chart-line"></i> Overview
+          </button>
+          <button class="dash-nav-btn" data-tab="profile">
+            <i class="fas fa-user"></i> Profile
+          </button>
+          <button class="dash-nav-btn" data-tab="bookings">
+            <i class="fas fa-calendar"></i> My Bookings
+          </button>
+          <button class="dash-nav-btn" data-tab="history">
+            <i class="fas fa-history"></i> History
+          </button>
+          <button class="dash-nav-btn" data-tab="invoices">
+            <i class="fas fa-file-invoice-dollar"></i> Invoices
+          </button>
+          <button class="dash-nav-btn" data-tab="notifications">
+            <i class="fas fa-bell"></i> Notifications
+          </button>
+        </nav>
+      </div>
+
+      <!-- Main Content Area -->
+      <div class="dashboard-main">
+        <!-- Overview Tab -->
+        <div class="tab-content active" id="overview">
+          <h2>Dashboard Overview</h2>
+          <div class="stats-grid">
+            <div class="stat-card">
+              <i class="fas fa-calendar-check"></i>
+              <h3 id="totalBookings">0</h3>
+              <p>Total Bookings</p>
+            </div>
+            <div class="stat-card">
+              <i class="fas fa-indian-rupee-sign"></i>
+              <h3 id="totalSpent">₹0</h3>
+              <p>Total Spent</p>
+            </div>
+            <div class="stat-card">
+              <i class="fas fa-check-circle"></i>
+              <h3 id="completedEvents">0</h3>
+              <p>Completed Events</p>
+            </div>
+            <div class="stat-card">
+              <i class="fas fa-hourglass-end"></i>
+              <h3 id="upcomingEvents">0</h3>
+              <p>Upcoming Events</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Profile Tab -->
+        <div class="tab-content" id="profile">
+          <h2>My Profile</h2>
+          <div class="profile-form">
+            <div class="form-group">
+              <label>Full Name</label>
+              <input type="text" id="profileName" readonly>
+            </div>
+            <div class="form-group">
+              <label>Email Address</label>
+              <input type="email" id="profileEmail" readonly>
+            </div>
+            <div class="form-group">
+              <label>Phone Number</label>
+              <input type="tel" id="profilePhone" placeholder="Enter your phone number">
+            </div>
+            <div class="form-group">
+              <label>Address</label>
+              <textarea id="profileAddress" placeholder="Enter your address"></textarea>
+            </div>
+            <button class="btn-save">Save Changes</button>
+          </div>
+        </div>
+
+        <!-- My Bookings Tab -->
+        <div class="tab-content" id="bookings">
+          <h2>My Bookings</h2>
+          <div id="bookingsList" class="bookings-list">
+            <p class="empty-msg">No bookings yet. <a href="#booking">Book an event now!</a></p>
+          </div>
+        </div>
+
+        <!-- History Tab -->
+        <div class="tab-content" id="history">
+          <h2>Event History</h2>
+          <div id="historyList" class="history-list">
+            <p class="empty-msg">No event history yet.</p>
+          </div>
+        </div>
+
+        <!-- Invoices Tab -->
+        <div class="tab-content" id="invoices">
+          <h2>Invoices & Payments</h2>
+          <div id="invoicesList" class="invoices-list">
+            <p class="empty-msg">No invoices yet.</p>
+          </div>
+        </div>
+
+        <!-- Notifications Tab -->
+        <div class="tab-content" id="notifications">
+          <h2>Notifications</h2>
+          <div id="notificationsList" class="notifications-list">
+            <div class="notification-item">
+              <i class="fas fa-star"></i>
+              <div class="notification-content">
+                <h4>Welcome to Royal Event!</h4>
+                <p>Thank you for creating an account. Explore our packages and book your event.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SCRIPTS ================= -->
+<script src="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+
+<script>
+  (function(){
+    emailjs.init("wZLlLv_U2CSWRrKag"); // tera Public Key
+  })();
+</script>
+
+<script src="js/script.js"></script>
+<!-- NEW: PHP Backend API Integration -->
+<script src="js/api.js"></script>
+
+<script>
+  // Menu toggle
+  let menu = document.querySelector("#menu-bars");
+  let navbar = document.querySelector(".navbar");
+  menu.onclick = () => {
+    menu.classList.toggle("fa-times");
+    navbar.classList.toggle("active");
+  };
+  window.onscroll = () => {
+    menu.classList.remove("fa-times");
+    navbar.classList.remove("active");
+  };
+
+  // Sliders
+  new Swiper(".home-slider", {
+    effect: "coverflow",
+    grabCursor: true,
+    centeredSlides: true,
+    slidesPerView: "auto",
+    loop: true,
+    autoplay: { delay: 3000, disableOnInteraction: false },
+  });
+  new Swiper(".review-slider", {
+    slidesPerView: 1,
+    loop: true,
+    autoplay: { delay: 5000, disableOnInteraction: false },
+  });
+
+  // Email lowercase
+  const emailInput = document.querySelector('input[type="email"]');
+  if(emailInput){
+    emailInput.addEventListener("input", () => {
+      emailInput.value = emailInput.value.toLowerCase();
+    });
+  }
+
+  // EmailJS form submit
+  document.addEventListener("DOMContentLoaded", function() {
+    const form = document.getElementById("contact-form");
+    form.addEventListener("submit", function(e) {
+      e.preventDefault();
+      emailjs.sendForm(
+        "service_ycmxk29",
+        "template_uys9dob",
+        this
+      ).then(
+        function() {
+          alert("Message sent successfully! ✅");
+          form.reset();
+        },
+        function(error) {
+          alert("FAILED ❌ " + error.text);
+        }
+      );
+    });
+  });
+</script>
+
+<!-- WhatsApp Floating Button -->
+<div class="whatsapp-button" id="whatsappBtn">
+  <i class="fab fa-whatsapp"></i>
+  <span class="whatsapp-text">Chat with us</span>
+</div>
+
+<script>
+  // WhatsApp Button Click Handler
+  document.getElementById("whatsappBtn").addEventListener("click", function(){
+    const phoneNumber = "919359402109"; // Your WhatsApp number
+    const message = "Hello! I am interested in booking an event.";
+    const whatsappURL = `https://wa.me/${phoneNumber}?text=${encodeURIComponent(message)}`;
+    window.open(whatsappURL, "_blank");
+  });
+</script>
+</body>
+</html>
